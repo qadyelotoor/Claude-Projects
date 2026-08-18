@@ -1,0 +1,14 @@
+{
+  "name": "lametric-visitor-clock",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Cloudflare Worker that feeds scentencedforlife.com Web Analytics to a LaMetric clock app.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}

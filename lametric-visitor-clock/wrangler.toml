@@ -1,0 +1,12 @@
+name = "lametric-visitor-clock"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[observability]
+enabled = true
+
+# Secrets (set with `wrangler secret put <NAME>`, never store them here):
+#   CF_API_TOKEN          Cloudflare API token, Account Analytics:Read
+#   CF_ACCOUNT_ID         Cloudflare account ID that owns scentencedforlife.com
+#   CF_SITE_TAG           Web Analytics "site tag" (beacon token) for the site
+#   LAMETRIC_SHARED_SECRET  Random string; LaMetric must send it as X-Access-Token
